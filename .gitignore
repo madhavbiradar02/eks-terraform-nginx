@@ -1,0 +1,12 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Sensitive files
+*.tfvars
+*.pem
+
+# OS files
+.DS_Store
